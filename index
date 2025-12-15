@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SMKN 1 Wakatobi</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #0d6efd, #0a58ca);
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin-bottom: 10px;
+    }
+    nav {
+      background: #0a58ca;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: white;
+      padding: 12px 16px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      background: #084298;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .card {
+      background: #f8f9fa;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .jurusan {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    footer {
+      background: #212529;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>SMKN 1 Wakatobi</h1>
+  <p>Unggul, Terampil, dan Berkarakter</p>
+</header>
+
+<nav>
+  <a href="#profil">Profil</a>
+  <a href="#visi">Visi & Misi</a>
+  <a href="#jurusan">Jurusan</a>
+  <a href="#kontak">Kontak</a>
+</nav>
+
+<section id="profil">
+  <div class="card">
+    <h2>Profil Sekolah</h2>
+    <p>
+      SMKN 1 Wakatobi adalah sekolah menengah kejuruan yang berkomitmen
+      mencetak lulusan yang kompeten, siap kerja, dan berdaya saing sesuai
+      dengan kebutuhan dunia usaha dan dunia industri.
+    </p>
+  </div>
+</section>
+
+<section id="visi">
+  <div class="card">
+    <h2>Visi</h2>
+    <p>
+      Terwujudnya lulusan yang unggul, berkarakter, berwawasan lingkungan,
+      dan siap bersaing di dunia kerja.
+    </p>
+  </div>
+  <div class="card">
+    <h2>Misi</h2>
+    <ul>
+      <li>Menyelenggarakan pendidikan kejuruan yang bermutu</li>
+      <li>Mengembangkan keterampilan sesuai kompetensi keahlian</li>
+      <li>Menanamkan karakter disiplin dan tanggung jawab</li>
+      <li>Menjalin kerja sama dengan dunia usaha dan industri</li>
+    </ul>
+  </div>
+</section>
+
+<section id="jurusan">
+  <h2>Program Keahlian</h2>
+  <div class="jurusan">
+    <div class="card">
+      <h3>Teknik Komputer dan Jaringan (TKJ)</h3>
+      <p>Membekali siswa dengan kemampuan jaringan komputer dan IT.</p>
+    </div>
+    <div class="card">
+      <h3>Teknik Kendaraan Ringan (TKR)</h3>
+      <p>Fokus pada perawatan dan perbaikan kendaraan ringan.</p>
+    </div>
+    <div class="card">
+      <h3>Perhotelan (PHL)</h3>
+      <p>Menghasilkan lulusan siap kerja di bidang jasa perhotelan.</p>
+    </div>
+    <div class="card">
+      <h3>Agribisnis Perikanan Air Payau dan Laut (APAPL)</h3>
+      <p>Mengembangkan kompetensi di bidang perikanan dan kelautan.</p>
+    </div>
+  </div>
+</section>
+
+<section id="kontak">
+  <div class="card">
+    <h2>Kontak Kami</h2>
+    <p>Alamat: Kabupaten Wakatobi, Sulawesi Tenggara</p>
+    <p>Email: smkn1wakatobi@email.sch.id</p>
+    <p>Telepon: 08xxxxxxxxxx</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 SMKN 1 Wakatobi. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
